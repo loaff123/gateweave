@@ -91,6 +91,14 @@ def run(browser, base, width, height, folder, axe):
         return loc('#db').inner_text()
     assert gain()=='+42.45'
     assert loc('#windows button').count()==3
+    # Exercise transient zero geometry, e.g. when an embedded panel is hidden.
+    loc('#panel').evaluate('''p=>{
+      p.hidden=true
+      window.dispatchEvent(new Event("resize"))
+      p.hidden=false
+      window.dispatchEvent(new Event("resize"))
+    }''')
+    assert not errors,errors[:4]
     shots('')
     audit('default')
     assert save('#csv')==subprocess.check_output(['node','cli.mjs','demo','--csv'])
