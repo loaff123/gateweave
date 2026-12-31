@@ -43,7 +43,7 @@ function plot(){
     [L('Gate · LUFS','门限 · LUFS'),num(r.gate)],[L('Included','计入'),r.kept+' / '+r.blocks]]
   el('meters').innerHTML=stats.map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('')
   put('duration',num(audio.frames/48000)+' s · '+audio.channels+' ch')
-  const graph=el('graph'), w=graph.clientWidth-42
+  const graph=el('graph'), w=Math.max(1,graph.clientWidth-42)
   const y=v=>8+(Math.max(0,Math.min(90,10-v)))*1.39
   let svg=''
   for(const l of [0,-20,-40,-60,-80]){
@@ -65,7 +65,7 @@ function plot(){
   const center=report.closest??0
   const lo=zoom?Math.max(LOW,(windows[0]?.[0]??center)-100):LOW
   const hi=zoom?Math.min(HIGH,(windows.at(-1)?.[1]??center)+100):HIGH
-  const c=el('curve'), width=c.clientWidth-61
+  const c=el('curve'), width=Math.max(1,c.clientWidth-61)
   const x=t=>48+(t-lo)*width/(hi-lo)
   const span=zoom?tolerance+1.4:54
   const Y=v=>89+72*(target-v)/span
@@ -188,5 +188,11 @@ el('wav').onclick=()=>{
   }catch(e){put('confirm',L('Export blocked. Try a nearby gain. ','导出被阻止，请试试附近档位。')+e.message)}
 }
 for(const k of settings)el(k).oninput=refresh
-window.onresize=()=>{if(report)plot()}
+function redraw(){
+  if(report && el('graph').clientWidth>42 && el('curve').clientWidth>61) plot()
+}
+window.onresize=redraw
+const sizes=new ResizeObserver(redraw)
+sizes.observe(el('graph'))
+sizes.observe(el('curve'))
 openBytes(demo())
