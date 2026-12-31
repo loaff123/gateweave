@@ -1,5 +1,7 @@
 # GateWeave
 
+[Open GateWeave · 在线体验](https://loaff123.github.io/gateweave/)
+
 A 9-second calibration clip has **three separate gain ranges** that bring it within 0.2 LU of −23 LUFS. Adding the difference between the target and the original meter reading lands at −25.13 LUFS. Gain changes which quiet blocks the meter counts.
 
 GateWeave finds every working 0.01 dB setting in a specified range for a clip under a sample peak limit. Use it to check a quiet voice take or to explain a surprising loudness reading. The browser runs the measurement locally and never plays the clip.
