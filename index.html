@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d24">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<title>GateWeave · Loudness</title>
+<header><div class="wrap line">
+<h1><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 12v8M11 4v24M19 9v14M27 1v30M35 12v8"/></svg>GateWeave</h1>
+<span id="sub"></span><button id="lang">简体中文</button>
+</div></header>
+<main class="wrap">
+<section class="toolbar">
+<div><label for="scene" id="ls"></label><select id="scene"></select></div>
+<button id="load"></button><input hidden type="file" id="file" accept=".wav">
+<div><label for="target" id="lt"></label><input id="target" type="number" min="-40" max="-12" step=".01" value="-23"></div>
+<div><label for="tol" id="lw"></label><input id="tol" type="number" min=".01" max="2" step=".01" value="0.20"></div>
+<div><label for="limit" id="lp"></label><input id="limit" type="number" min="-12" max="0" step=".01" value="-1"></div>
+<button id="reset"></button>
+</section>
+<p id="help"></p><div id="error" role="alert"></div>
+<div id="panel" hidden>
+<div class="deck">
+<section class="scope">
+<div class="line"><h2 id="timeline"></h2><span id="duration"></span></div>
+<div class="legend"><span id="active"></span><span id="rel"></span><span id="abs"></span></div>
+<svg id="graph" role="img"></svg>
+<div class="stats" id="meters"></div>
+</section>
+<section class="trim">
+<div class="line"><h2 id="pick"></h2><span id="badge"></span></div>
+<div class="big"><output for="gain" id="db"></output> dB</div>
+<input type="range" id="gain" min="-3600" max="6000">
+<div class="line ends"><span>−36</span><span id="fine"></span><span>+60</span></div>
+<div class="line actions"><button id="back">−0.01</button><button id="best"></button><button id="forth">+0.01</button></div>
+<button id="wav"></button>
+<div id="confirm" role="status"></div>
+</section></div>
+<div class="detail">
+<section><div class="line"><h2 id="response"></h2><button id="zoom"></button></div>
+<svg id="curve" role="img"></svg>
+<p id="hint"></p></section>
+<section><div class="line"><h2 id="solutions"></h2><button id="csv">↓ CSV</button></div>
+<div id="windows"></div>
+<h3 id="compare"></h3><div id="readings"></div>
+</section></div>
+</div>
+<footer id="notes"></footer>
+</main>
+<script type="module" src="./app.mjs"></script>
+</html>

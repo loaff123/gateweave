@@ -1,0 +1,305 @@
+{
+  "ffmpeg": "7.1.5-0+deb13u1",
+  "seed": 729401,
+  "n": 16,
+  "max_error": {
+    "lufs": 0.04965,
+    "peak": 0.049275
+  },
+  "rejected": [
+    "lufs",
+    "peak",
+    "blocks",
+    "last-sample spike"
+  ],
+  "rows": [
+    {
+      "case": [
+        "mono",
+        "white",
+        "steady",
+        0.1,
+        "s16"
+      ],
+      "ffmpeg": {
+        "lufs": -21.6,
+        "peak": -20.0
+      },
+      "gateweave": {
+        "lufs": -21.640052,
+        "peak": -19.99947,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mirror",
+        "white",
+        "steady",
+        0.1,
+        "s16"
+      ],
+      "ffmpeg": {
+        "lufs": -18.6,
+        "peak": -20.0
+      },
+      "gateweave": {
+        "lufs": -18.629752,
+        "peak": -19.99947,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "dark",
+        "steady",
+        0.25,
+        "s24"
+      ],
+      "ffmpeg": {
+        "lufs": -47.5,
+        "peak": -32.1
+      },
+      "gateweave": {
+        "lufs": -47.47201,
+        "peak": -32.131343,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "opposite",
+        "dark",
+        "steady",
+        0.25,
+        "s24"
+      ],
+      "ffmpeg": {
+        "lufs": -44.5,
+        "peak": -32.1
+      },
+      "gateweave": {
+        "lufs": -44.46171,
+        "peak": -32.131343,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "bright",
+        "steady",
+        0.05,
+        "s32"
+      ],
+      "ffmpeg": {
+        "lufs": -30.5,
+        "peak": -26.0
+      },
+      "gateweave": {
+        "lufs": -30.455933,
+        "peak": -26.045376,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "right",
+        "bright",
+        "steady",
+        0.05,
+        "s32"
+      ],
+      "ffmpeg": {
+        "lufs": -30.5,
+        "peak": -26.0
+      },
+      "gateweave": {
+        "lufs": -30.455933,
+        "peak": -26.045376,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "white",
+        "quiet-head",
+        0.15,
+        "f32"
+      ],
+      "ffmpeg": {
+        "lufs": -18.8,
+        "peak": -16.5
+      },
+      "gateweave": {
+        "lufs": -18.83782,
+        "peak": -16.478373,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "split",
+        "dark",
+        "quiet-head",
+        0.4,
+        "f32"
+      ],
+      "ffmpeg": {
+        "lufs": -22.3,
+        "peak": -20.0
+      },
+      "gateweave": {
+        "lufs": -22.330324,
+        "peak": -20.000199,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "bright",
+        "pause",
+        0.05,
+        "s16"
+      ],
+      "ffmpeg": {
+        "lufs": -32.0,
+        "peak": -26.0
+      },
+      "gateweave": {
+        "lufs": -31.9835,
+        "peak": -26.049275,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "opposite",
+        "bright",
+        "pause",
+        0.05,
+        "s16"
+      ],
+      "ffmpeg": {
+        "lufs": -29.0,
+        "peak": -26.0
+      },
+      "gateweave": {
+        "lufs": -28.9732,
+        "peak": -26.049275,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "white",
+        "tail",
+        0.002,
+        "s24"
+      ],
+      "ffmpeg": {
+        "lufs": -55.6,
+        "peak": -1.4
+      },
+      "gateweave": {
+        "lufs": -55.61945,
+        "peak": -1.41813,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "right",
+        "white",
+        "tail",
+        0.002,
+        "s24"
+      ],
+      "ffmpeg": {
+        "lufs": -55.6,
+        "peak": -1.4
+      },
+      "gateweave": {
+        "lufs": -55.61945,
+        "peak": -1.41813,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "white",
+        "steady",
+        0.0005,
+        "f32"
+      ],
+      "ffmpeg": {
+        "lufs": -67.7,
+        "peak": -66.0
+      },
+      "gateweave": {
+        "lufs": -67.66065,
+        "peak": -66.020606,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mirror",
+        "white",
+        "steady",
+        0.0005,
+        "f32"
+      ],
+      "ffmpeg": {
+        "lufs": -64.7,
+        "peak": -66.0
+      },
+      "gateweave": {
+        "lufs": -64.65035,
+        "peak": -66.020606,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "mono",
+        "dark",
+        "quiet-head",
+        0.8,
+        "s32"
+      ],
+      "ffmpeg": {
+        "lufs": -38.0,
+        "peak": -22.5
+      },
+      "gateweave": {
+        "lufs": -38.030518,
+        "peak": -22.475747,
+        "blocks": 17
+      }
+    },
+    {
+      "case": [
+        "split",
+        "white",
+        "quiet-head",
+        0.2,
+        "s32"
+      ],
+      "ffmpeg": {
+        "lufs": -16.1,
+        "peak": -14.0
+      },
+      "gateweave": {
+        "lufs": -16.075755,
+        "peak": -13.979598,
+        "blocks": 17
+      }
+    }
+  ]
+}
